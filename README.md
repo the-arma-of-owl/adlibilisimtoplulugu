@@ -75,4 +75,4 @@ Detaylı deployment rehberi için [DEPLOYMENT.md](./DEPLOYMENT.md) dosyasına ba
 
 ## 📄 Lisans
 
-ISC
+[MIT](LICENSE) © 2025 Efe Çam ([efe.im](https://efe.im)). Kullanabilir, değiştirebilir ve dağıtabilirsiniz; telif satırını ve lisans metnini korumanız zorunludur. Logolar ve üçüncü taraf görseller bu lisansın kapsamında değildir.
